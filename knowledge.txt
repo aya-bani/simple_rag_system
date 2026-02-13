@@ -1,0 +1,6 @@
+RAG stands for Retrieval-Augmented Generation.
+It combines a retriever and a language model.
+The retriever finds relevant documents.
+The language model generates answers using those documents.
+Embeddings convert text into vectors.
+FAISS is used for similarity search.
